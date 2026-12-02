@@ -14,7 +14,7 @@ SUPABASE_DB_USER=USUARIO_DA_CONEXAO
 SUPABASE_DB_PASSWORD=SENHA_DO_BANCO
 SUPABASE_DB_PASSWORD_CONFIRMED=true
 ADMIN_EMAIL=admin@admin.com
-ADMIN_INITIAL_PASSWORD=SENHA_INICIAL
+ADMIN_INITIAL_PASSWORD=SENHA_INICIAL@
 ```
 
 Sem host e usuário explícitos, o script usa a conexão direta db.cksitbpgppadpqyxliih.supabase.co, usuário postgres. O banco deste projeto ainda precisa ser validado com a senha PostgreSQL correta; a senha de login do site Supabase é outra credencial.
