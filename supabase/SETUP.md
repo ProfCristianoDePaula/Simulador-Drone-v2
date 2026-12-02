@@ -1,13 +1,13 @@
 # Ativar o banco e o administrador
 
-Projeto Supabase: owxevzgjqdmdluxcehim.
+Projeto Supabase: cksitbpgppadpqyxliih.
 
 ## 1. Validar a conexão
 
 No painel do Supabase, abra Connect e copie os parâmetros da conexão PostgreSQL. Para Session pooler, copie o host e o usuário exatamente como apresentados; o usuário normalmente inclui a referência do projeto. No .env local configure:
 
 ```dotenv
-SUPABASE_PROJECT_REF=owxevzgjqdmdluxcehim
+SUPABASE_PROJECT_REF=cksitbpgppadpqyxliih
 SUPABASE_DB_HOST=HOST_DA_CONEXAO
 SUPABASE_DB_PORT=5432
 SUPABASE_DB_USER=USUARIO_DA_CONEXAO
@@ -17,7 +17,7 @@ ADMIN_EMAIL=admin@admin.com
 ADMIN_INITIAL_PASSWORD=SENHA_INICIAL
 ```
 
-Sem host e usuário explícitos, o script usa a conexão direta db.owxevzgjqdmdluxcehim.supabase.co, usuário postgres. A última conexão validou TLS, mas retornou PAM authentication failed. Verifique a senha do banco e os parâmetros do Connect; a senha de login do site Supabase é outra credencial.
+Sem host e usuário explícitos, o script usa a conexão direta db.cksitbpgppadpqyxliih.supabase.co, usuário postgres. O banco deste projeto ainda precisa ser validado com a senha PostgreSQL correta; a senha de login do site Supabase é outra credencial.
 
 ## 2. Aplicar e criar o administrador
 

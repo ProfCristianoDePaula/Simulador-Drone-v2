@@ -38,7 +38,7 @@ A confirmação administrativa de e-mail usa `api/user-email.js` e requer `SUPAB
 
 npm test valida regras de avaliação, API e permissões com PostgreSQL local via PGlite. npm run check verifica sintaxe e separação dos HTML. npm run build gera a distribuição.
 
-Publicado em https://simulador-drone-v2.vercel.app em 28/09/2026. Migrações aplicadas no Supabase, 12 missões publicadas e login administrativo validado no endpoint de produção. Relatório pós-voo: 5 a 4.000 caracteres. Google depende da habilitação do provedor.
+O projeto Supabase configurado é `cksitbpgppadpqyxliih`. Antes de liberar a aplicação em produção, aplique as migrações e crie o administrador conforme [supabase/SETUP.md](supabase/SETUP.md), configure as variáveis de servidor na Vercel e valide o login no domínio publicado. Relatório pós-voo: 5 a 4.000 caracteres. Google depende da habilitação do provedor.
 
 ## Organização e limites
 

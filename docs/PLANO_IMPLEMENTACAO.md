@@ -1,7 +1,7 @@
 # Plano de implementação — Mini 4 Lab
 
 Projeto local: `C:\Projeto\Drone`  
-Supabase definitivo: `owxevzgjqdmdluxcehim`  
+Supabase: `cksitbpgppadpqyxliih`  
 Data do planejamento: 24/09/2026
 
 ## Resultado esperado

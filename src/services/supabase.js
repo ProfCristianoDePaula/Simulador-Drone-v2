@@ -1,5 +1,5 @@
-export const SUPABASE_URL = 'https://owxevzgjqdmdluxcehim.supabase.co';
-export const SUPABASE_PUBLIC_KEY = 'sb_publishable_0QYy50Ay1hscTPd4vOB9rA_KSJflXjv';
+export const SUPABASE_URL = 'https://cksitbpgppadpqyxliih.supabase.co';
+export const SUPABASE_PUBLIC_KEY = 'sb_publishable_yczgapFvPsKODwavIZOqjw_hbQUH2oh';
 let pending;
 export function getClient() {
   if (!SUPABASE_PUBLIC_KEY) return Promise.reject(new Error('Falta configurar a chave pública do novo projeto Supabase.'));

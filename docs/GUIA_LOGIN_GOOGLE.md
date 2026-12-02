@@ -9,7 +9,7 @@
 5. Em **Authorized JavaScript origins**, informe `https://SEU-DOMINIO` e, para desenvolvimento, `http://localhost:5173`.
 6. Em **Authorized redirect URIs**, informe exatamente:
 
-   `https://owxevzgjqdmdluxcehim.supabase.co/auth/v1/callback`
+   `https://cksitbpgppadpqyxliih.supabase.co/auth/v1/callback`
 
 7. No Supabase → Authentication → Sign In / Providers → Google, habilite o provedor e salve Client ID e Client Secret. O segredo fica nesse painel.
 8. Em Authentication → URL Configuration, configure Site URL como `https://SEU-DOMINIO` e autorize os retornos:
